@@ -1,3 +1,6 @@
+> [!NOTE]
+> AI was used during the development of this project to assist with implementation, debugging and documentation. The overall architecture, design decisions and project direction are my own.
+
 This Tool originated under OpnForge and was moved to Verto-It [https://www.verto-it.com](https://www.verto-it.com)
 
 
